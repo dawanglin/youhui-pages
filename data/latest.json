@@ -2004,5 +2004,7 @@
       "verify_status": "待核对"
     }
   ],
-  "errors": []
+  "errors": [
+    "浦发银行: HTTPError: HTTP Error 429: Too Many Requests"
+  ]
 }
