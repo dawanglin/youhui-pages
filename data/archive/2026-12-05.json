@@ -2004,7 +2004,5 @@
       "verify_status": "待核对"
     }
   ],
-  "errors": [
-    "拼多多: HTTPError: HTTP Error 429: Too Many Requests"
-  ]
+  "errors": []
 }
