@@ -1980,9 +1980,6 @@
     }
   ],
   "errors": [
-    "阿里巴巴: HTTPError: HTTP Error 429: Too Many Requests",
-    "哔哩哔哩: HTTPError: HTTP Error 429: Too Many Requests",
-    "360: HTTPError: HTTP Error 429: Too Many Requests",
-    "建设银行: HTTPError: HTTP Error 429: Too Many Requests"
+    "美团: HTTPError: HTTP Error 429: Too Many Requests"
   ]
 }
